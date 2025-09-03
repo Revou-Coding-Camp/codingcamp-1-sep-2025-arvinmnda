@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #68309c; /* gelap */
+    margin: 0;
+    padding: 0;
+    color: #fff;
+  }
+  
+  .container {
+    max-width: 700px;
+    margin: 60px auto;
+    background: #955353;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(90, 25, 154, 0.3);
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #000000;
+  }
+  
+  /* Form */
+  form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  form input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #000000;
+    color: #fff;
+  }
+  
+  form input:focus {
+    outline: 2px solid #000000;
+  }
+  
+  .add-btn {
+    padding: 0 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    background: #000000;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .add-btn:hover {
+    background: #000000;
+  }
+  
+  /* Action Buttons */
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  }
+  
+  .actions button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  #filter-btn {
+    background: #000000;
+    color: #fff;
+  }
+  
+  #filter-btn:hover {
+    background: #4b5563;
+  }
+  
+  #delete-all {
+    background: #000000;
+    color: #fff;
+  }
+  
+  #delete-all:hover {
+    background: #000000;
+  }
+  
+  /* Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111827;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #000000;
+    color: #d1d5db;
+  }
+  
+  th {
+    background: #000000;
+    text-transform: uppercase;
+    font-size: 13px;
+    color: #9ca3af;
+  }
+  
+  tr:hover td {
+    background: #000000;
+  }
+  
+  .empty {
+    text-align: center;
+    color: #6b7280;
+    padding: 20px;
+  }
+  
